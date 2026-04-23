@@ -1,0 +1,47 @@
+23-Apr-2026 13:23:22.397 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.54
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 22:31:53 UTC
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.54.0
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54
+23-Apr-2026 13:23:22.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\conf\logging.properties
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54
+23-Apr-2026 13:23:22.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\temp
+23-Apr-2026 13:23:22.433 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.14] using APR version [1.7.6].
+23-Apr-2026 13:23:22.438 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+23-Apr-2026 13:23:22.683 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 13:23:22.739 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [526] milliseconds
+23-Apr-2026 13:23:22.864 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+23-Apr-2026 13:23:22.872 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.54]
+23-Apr-2026 13:23:22.888 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\CampusNavBookingSystem]
+23-Apr-2026 13:23:23.716 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+23-Apr-2026 13:23:23.803 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\CampusNavBookingSystem] has finished in [915] ms
+23-Apr-2026 13:23:23.815 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\docs]
+23-Apr-2026 13:23:23.854 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\docs] has finished in [34] ms
+23-Apr-2026 13:23:23.855 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\examples]
+23-Apr-2026 13:23:24.188 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\examples] has finished in [333] ms
+23-Apr-2026 13:23:24.196 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\host-manager]
+23-Apr-2026 13:23:24.244 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\host-manager] has finished in [48] ms
+23-Apr-2026 13:23:24.247 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\manager]
+23-Apr-2026 13:23:24.271 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\manager] has finished in [24] ms
+23-Apr-2026 13:23:24.280 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\ROOT]
+23-Apr-2026 13:23:24.297 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\soham\Documents\Codex\2026-04-23-files-mentioned-by-the-user-mpj\tools\apache-tomcat-10.1.54\webapps\ROOT] has finished in [18] ms
+23-Apr-2026 13:23:24.312 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+23-Apr-2026 13:23:24.367 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1629] milliseconds
+^C

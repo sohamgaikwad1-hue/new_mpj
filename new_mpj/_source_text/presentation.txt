@@ -1,0 +1,158 @@
+--- Slide 1 ---
+Intelligent Campus Navigation & Facility Booking System
+MPJ Mini Project · MIT-WPU, Computer Engineering
+Ayman Sheth · Soham Gaikwad · Ketak Patole · Manas Mohite
+Guide: 
+Suhas Joshi
+
+--- Slide 2 ---
+The Problem We're Solving
+Campus resource management today is fragmented and error-prone. Students and faculty waste time navigating a broken system.
+🗓️
+ Double Bookings
+Scheduling conflicts arise frequently with no centralized availability check.
+⚠️
+ No Priority System
+Important events like exams compete with routine bookings unfairly.
+🧭
+ Poor Navigation
+New students struggle to locate classrooms and facilities on campus.
+Result:
+ Inefficient use of campus resources and a frustrating experience for everyone.
+
+--- Slide 3 ---
+Project Objectives
+We’re building a 
+powerful intelligent platform
+that 
+transforms
+ how campus facilities are discovered, managed, and booked.
+Centralized Booking
+One platform for all facility reservations.
+Smart Scheduling
+Automatically detect and prevent conflicts.
+Multithreading
+Handle concurrent requests safely and efficiently.
+Java & JDBC
+Apply OOP, synchronization, and database connectivity.
+
+--- Slide 4 ---
+System Architecture
+The system follows a clean 
+4-layer architecture
+, ensuring modularity, scalability, and ease of maintenance.
+Application Layer
+Business logic and booking engine
+Data Access
+JDBC operations and DAOs
+Core Database
+MySQL/PostgreSQL
+Each layer has a distinct responsibility — the UI communicates with business logic, which queries the database through a dedicated data access layer. This separation makes the system easier to test, debug, and extend.
+
+--- Slide 5 ---
+Tools & Technologies
+☕
+ Programming Language
+Java — core language for all system logic and OOP implementation.
+🗄️
+ Database
+MySQL / PostgreSQL — structured storage for bookings, users, and facilities.
+🔌
+ Connectivity
+JDBC — Java Database Connectivity for seamless database operations.
+💻
+ IDE
+Eclipse / IntelliJ — development environment for coding and debugging.
+OOP
+Inheritance & Polymorphism
+Multithreading
+Concurrent request handling
+Synchronization
+Race condition prevention
+
+--- Slide 6 ---
+Module Overview
+The system is divided into six focused modules, each handling a specific responsibility for clean organization and maintainability.
+User Management
+Registration, authentication, and role-based access for students and faculty.
+Campus Navigation
+Helps users locate classrooms, labs, and facilities across campus.
+Facility Booking
+Core engine for reserving rooms, halls, and other campus resources.
+Multithreading
+Manages simultaneous booking requests without conflicts or data corruption.
+Priority & Conflict Resolution
+Assigns priority levels — exams always take precedence over routine bookings.
+Database Management
+Handles all JDBC operations, queries, and persistent data storage.
+
+--- Slide 7 ---
+Real-World Use Cases
+1
+Exam Hall Booking
+Highest priority — automatically overrides any existing reservation during exam season.
+2
+Faculty Room Booking
+Lecturers reserve lecture rooms in advance with conflict-free scheduling.
+3
+Student Club Reservations
+Clubs book meeting rooms fairly, with clear availability visibility.
+4
+New Student Navigation
+First-year students locate classrooms and facilities with guided directions.
+
+--- Slide 8 ---
+System in Action
+A walkthrough of the key interfaces and outputs that demonstrate how the system works in practice.
+Booking Interface
+Users select facility, date, and time slot through a structured console menu.
+Booking Confirmation
+Instant confirmation output with room number, time slot, and booking ID.
+Conflict Resolution
+When a clash is detected, the system suggests alternative slots or applies priority rules.
+Login Page
+Users enter their credentials (username and password) to securely access the system based on their role (Admin, Faculty, or Student).
+
+--- Slide 9 ---
+Challenges & How We Solved Them
+⚡
+ Concurrent Requests
+Multiple users booking simultaneously risked data conflicts. Solved using 
+Java multithreading with synchronization blocks
+.
+🔒
+ Race Conditions
+Two threads could overwrite each other's bookings. Addressed with 
+mutex-style locking
+ on shared resources.
+🏆
+ Priority Logic
+Designing a fair priority system was complex. Solved with a 
+tiered priority model
+ — exams > faculty > students.
+🔌
+ JDBC Connectivity
+Stable database connections required careful error handling and 
+try-with-resources
+ patterns.
+
+--- Slide 10 ---
+Future Scope
+The current system lays a strong foundation. Here's where we envision taking it next.
+Mobile Application
+Dedicated Android/iOS app for on-the-go booking and navigation.
+GPS Navigation
+Real-time, GPS-based indoor and outdoor campus navigation.
+QR Room Tracking
+Scan QR codes at room entrances for instant check-in and availability.
+Notifications
+Email and SMS alerts for booking confirmations and reminders.
+AI Analytics
+Predictive insights on facility usage patterns and peak demand times.
+
+--- Slide 11 ---
+Conclusion
+Successfully implemented booking + navigation system
+Eliminates conflicts and improves efficiency
+Demonstrates real-world use of Java concepts
+Scalable and useful for large campuses
